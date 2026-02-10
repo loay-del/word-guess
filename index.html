@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+      <title>Word Guess Game</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layer">
+        <div class="contact-container">
+            <h2>Sign in</h2>
+            <p>welcome to words guess</p>
+            <div class="contact">
+                <input id="name" type="text" placeholder="Name" name="name" required>
+                <input id="password" type="password" placeholder="password" name="pass" required minlength="8">
+                <button id="mainBtn" class="btn">submite</button>
+            </div>
+            <span id="messageToEnter" class="mt-4"></span>
+        </div>
+    </div>
+
+
+
+
+    <h2 class="head-title text-center p-md-5 p-3">Word Guess Game</h2>
+    <div class="container-fluid container-game d-md-flex justify-content-between align-items-start mt-3 mt-md-5">
+        <div class="game">
+            <div class="inputs">
+
+            </div>
+            <div class="controle d-flex justify-content-center m-3 ">
+                <div class="check-btn w-75  ms-md-5 me-2"><button class="check  me-3 w-100 p-2 border-0">check word</button></div>
+                <div class="hint-btn w-25  "><button class="hint bg-danger w-100 p-2 border-0"><span>3</span>Hint</button></div>
+            </div>
+            <!-- <div class="message"></div> -->
+
+        </div>
+        <!-- Game Result Box -->
+        <div id="gameResult" class="hidden" >
+            <div class="result-content">
+                <p id="resultMessage"></p>
+                <p>Wins: <span id="winsCount">0</span> | Streak: <span id="streakCount">0</span></p>
+                <button id="playAgainBtn">Play Again</button>
+            </div>
+        </div>
+
+        <div class="keys text-center ">
+            
+            <h2 class="mb-3">key color</h2>
+            <div class="instructions">
+                <div class="key mb-3 d-flex align-items-center">
+                    <span class="in-place me-3"></span><div class="right">letter is right and in right palce</div>
+                </div>
+                <div class="key mb-3 d-flex">
+                    <span class="not-inPlace me-3"></span><div>letter is right and in wrong palce</div>
+                </div>
+                <div class="key mb-3 d-flex">
+                    <span class="wrong me-3"></span><div>letter is wrong and in wrong palce</div>
+                </div>
+            </div>
+            <button id="restart">restart</button>
+        </div>
+    </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
